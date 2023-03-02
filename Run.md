@@ -20,3 +20,11 @@ Then run that function
 ```console
 run hello_world
 ```
+
+If you would like to list out all the available functions type the following
+
+```console
+funcs
+```
+
+This will list out the names of each function
