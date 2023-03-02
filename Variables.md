@@ -5,7 +5,6 @@ There are two types of Variables
 Strings and Floats
 
 Variables can be used in many places that allow you to dynamically do things.
-
 Strings
 
 To create a string use the $ symbol
@@ -30,6 +29,9 @@ print $ *variable_name*
 ```
 
 You can also read from the console and write it into a string with the following syntax
+
+
+
 
 ```console
 read $ *variable_name*
@@ -64,5 +66,35 @@ read # *float_name*
 ```
 
 And like strings to read and write to floats make sure that variable exists first
+
+To push a variable's value to another one use the push command and without a space make sure to put a # for floats or a $ for strings
+Then type the variable you want to push to and the variable you want to pull from
+
+The syntax for floats is as follows
+
+```console
+push# *float you want to push to* *float you want to pull from*
+```
+
+For strings it is this
+
+```console
+push$ *string you want to push to* *string you want to pull from*
+```
+
+To add two variables use the add command and then without a space type the symbol of that variable
+This will add the to variables and then set the value of the first one to the value of the ones you added
+
+For floats the syntax is 
+
+```console
+add# *float you want to add to* *float you want to add*
+```
+
+For strings the syntax is
+
+```console
+add$ *string you want to add to* *string you want to add*
+```
 
 All variables are defined in the global scope and there is no way to change that
