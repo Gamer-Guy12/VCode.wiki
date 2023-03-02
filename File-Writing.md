@@ -6,7 +6,7 @@ next write the drive it is in as a capital letter and finally type the path but 
 Here is an example
 
 ```console
-write C Users\varun\OneDrive\Desktop\Language\BadCode.txt.txt
+write C Users\bob\OneDrive\Desktop\Language\BadCode.txt.txt
 ```
 
 This will then put you into write mode where you can write whatever you want to the file such as.
@@ -27,7 +27,7 @@ Your data will be saved.
 You can also open the path with a variable such as this
 
 ```console
-$ path Users\varun\OneDrive\Desktop\Language\BadCode.txt.txt
+$ path Users\bob\OneDrive\Desktop\Language\BadCode.txt.txt
 
 write C $ path
 ```
