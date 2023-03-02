@@ -6,8 +6,6 @@ Strings and Floats
 
 Variables can be used in many places that allow you to dynamically do things.
 
-Currently there are no ways of dynamically doing things but they will be added later
-
 Strings
 
 To create a string use the $ symbol
@@ -66,3 +64,5 @@ read # *float_name*
 ```
 
 And like strings to read and write to floats make sure that variable exists first
+
+All variables are defined in the global scope and there is no way to change that
