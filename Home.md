@@ -22,3 +22,19 @@ Language
 ```
 
 Then you will enter edit mode where you can write code and run it real-time each time you write a line
+
+To exit the editor use the exit command
+
+To do so first type 
+
+```console
+exit
+```
+
+You will then type
+
+```console
+n
+```
+
+To not exit or if you are sure that you want to exit press enter
