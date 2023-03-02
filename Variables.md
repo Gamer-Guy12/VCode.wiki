@@ -65,6 +65,17 @@ Also like strings you can read the console and write it to a variable like this
 read # *float_name*
 ```
 
+You can also multiply floats
+To do so use the mult command and then the float that you want to multiply to and the float you want to multiply
+
+The syntax is
+
+```console
+mult *variable 1* *variable 2*
+```
+
+The result will be that variable 1 will be equal to variable 1 times variable 2
+
 And like strings to read and write to floats make sure that variable exists first
 
 To push a variable's value to another one use the push command and without a space make sure to put a # for floats or a $ for strings
